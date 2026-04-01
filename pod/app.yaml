@@ -3,7 +3,7 @@ kind: Pod
 metadata:
   name: app
   labels:
-    app: app
+    app: nodejs
 spec:
   containers:
   - image: takytaky/app:v1
